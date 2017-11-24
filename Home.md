@@ -4,6 +4,7 @@ Here is the top supplier for pure Garcinia Cambogia extract for Canadians:
 
 garcinia cambogia australia 
 ![](http://healthxy.com/pocket1/imgs/canh.png)
+
 Click Here To Get Pure Garcinia Cambogia
 
 Pure Garcinia is by far the highest-quality GC product available anywhere.
