@@ -2,7 +2,6 @@ Garcinia Cambogia extract is a diet supplement that is gaining huge popularity. 
 
 Here is the top supplier for pure Garcinia Cambogia extract for Canadians:
 
-garcinia cambogia australia 
 ![](http://healthxy.com/pocket1/imgs/canh.png)
 
 Click Here To Get Pure Garcinia Cambogia
@@ -18,7 +17,6 @@ A healthy lifestyle is important any time you are trying to achieve a fat loss g
 Cambogia has been studied extensively and its research has been published all over the place. This nutraceutical has many great benefits that you can read about in detail below.
 
 ![](http://healthxy.com/pocket1/imgs/janky1/hcamolecule.jpg)
-weight loss graphic
 
 Here are just a few of the extract’s benefits:
 
