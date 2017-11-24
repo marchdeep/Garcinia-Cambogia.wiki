@@ -13,10 +13,11 @@ The capsules in this product are 100% pure Garcinia with no fillers. It also con
 
 A healthy lifestyle is important any time you are trying to achieve a fat loss goal- but this medicine has helped many people break their own personal records.
 
-The Weight-Loss Benefits of Garcinia
+## The Weight-Loss Benefits of Garcinia
 
 Cambogia has been studied extensively and its research has been published all over the place. This nutraceutical has many great benefits that you can read about in detail below.
 
+![](http://healthxy.com/pocket1/imgs/janky1/hcamolecule.jpg)
 weight loss graphic
 
 Here are just a few of the extract’s benefits:
