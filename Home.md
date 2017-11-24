@@ -3,7 +3,7 @@ Garcinia Cambogia extract is a diet supplement that is gaining huge popularity. 
 Here is the top supplier for pure Garcinia Cambogia extract for Canadians:
 
 garcinia cambogia australia 
-![](http://levelxinteractive.go2cloud.org/aff_c?offer_id=78&aff_id=1026&aff_sub=ca1)
+![](http://healthxy.com/pocket1/imgs/canh.png)
 Click Here To Get Pure Garcinia Cambogia
 
 Pure Garcinia is by far the highest-quality GC product available anywhere.
